@@ -1,0 +1,13 @@
+{
+  "name": "model-routing",
+  "version": "0.1.0",
+  "description": "Opus orchestrates, Sonnet and Haiku execute, scripts before AI. Session rule, three roles, a guard that keeps subagents off Opus, and an on-demand token report by model and role.",
+  "author": {
+    "name": "rafacidral",
+    "url": "https://github.com/rafacidral"
+  },
+  "homepage": "https://github.com/rafacidral/claude-plugins",
+  "repository": "https://github.com/rafacidral/claude-plugins",
+  "license": "MIT",
+  "keywords": ["model-routing", "subagents", "delegation", "cost", "tokens"]
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "https://code.claude.com/schemas/marketplace.json",
+  "name": "rafacidral-plugins",
+  "owner": {
+    "name": "rafacidral",
+    "url": "https://github.com/rafacidral"
+  },
+  "metadata": {
+    "description": "Claude Code plugins focused on spending fewer tokens without losing quality."
+  },
+  "plugins": [
+    {
+      "name": "model-routing",
+      "source": "./plugins/model-routing",
+      "description": "Opus orchestrates, Sonnet and Haiku execute, scripts before AI. A guard keeps subagents off Opus, an on-demand report shows tokens by model and role.",
+      "keywords": ["model-routing", "subagents", "delegation", "cost", "tokens", "opus", "sonnet", "haiku"]
+    }
+  ]
+}

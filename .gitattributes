@@ -1,0 +1,2 @@
+# Force LF: hook scripts run under sh, CRLF would break them on Windows clones
+* text=auto eol=lf
