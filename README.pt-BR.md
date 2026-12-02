@@ -9,6 +9,7 @@ Plugins do Claude Code focados em gastar menos tokens sem perder qualidade.
 | Plugin | O que faz |
 |---|---|
 | [model-routing](plugins/model-routing) | O Opus orquestra, o Sonnet e o Haiku executam, scripts antes de IA. Uma regra de sessão, três papéis de subagente (collector, executor, reviewer), um guarda que mantém os subagentes fora do Opus e um relatório sob demanda de tokens por modelo e papel. |
+| [context-budget](plugins/context-budget) | Mantém leituras grandes fora do contexto: um guarda pede uma leitura filtrada antes de um arquivo ou log grande ser carregado, e um relatório sob demanda mostra o que mais enche o contexto e quais documentos locais são usados ou nunca lidos. |
 
 ## Instalação
 

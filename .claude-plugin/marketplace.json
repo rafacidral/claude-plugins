@@ -14,6 +14,12 @@
       "source": "./plugins/model-routing",
       "description": "Opus orchestrates, Sonnet and Haiku execute, scripts before AI. A guard keeps subagents off Opus, an on-demand report shows tokens by model and role.",
       "keywords": ["model-routing", "subagents", "delegation", "cost", "tokens", "opus", "sonnet", "haiku"]
+    },
+    {
+      "name": "context-budget",
+      "source": "./plugins/context-budget",
+      "description": "A guard that asks for a filtered read before a big file or log enters the context, and an on-demand report of what fills the context and which local docs are actually used.",
+      "keywords": ["context", "tokens", "read-guard", "report", "knowledge-base"]
     }
   ]
 }

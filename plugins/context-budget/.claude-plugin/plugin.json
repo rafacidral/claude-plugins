@@ -1,0 +1,13 @@
+{
+  "name": "context-budget",
+  "version": "0.1.0",
+  "description": "Keeps large reads out of the context: a guard that asks for a filtered read before a big file or log enters the session, and an on-demand report of what fills the context and which local docs are actually used.",
+  "author": {
+    "name": "rafacidral",
+    "url": "https://github.com/rafacidral"
+  },
+  "homepage": "https://github.com/rafacidral/claude-plugins",
+  "repository": "https://github.com/rafacidral/claude-plugins",
+  "license": "MIT",
+  "keywords": ["context", "tokens", "read-guard", "report", "knowledge-base"]
+}
